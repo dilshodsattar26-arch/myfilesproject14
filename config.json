@@ -1,0 +1,8 @@
+{
+    "name": "mainutils-service",
+    "version": "1.0.14",
+    "private": false,
+    "environment": "production",
+    "build_id": 680,
+    "allow_public_access": true
+}
